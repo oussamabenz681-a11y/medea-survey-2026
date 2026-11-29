@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -274,4 +273,1399 @@
     }
 
     .demo-question.invalid {
-      border-color:
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .q-label {
+      font-weight: 700;
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .req-star {
+      color: var(--danger);
+      font-weight: 800;
+    }
+
+    .options-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .choice-chip {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 14px;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: var(--transition);
+      user-select: none;
+    }
+
+    .choice-chip:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .choice-chip input[type="radio"] {
+      accent-color: var(--primary);
+      width: 17px;
+      height: 17px;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .choice-chip:has(input:checked) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      box-shadow: 0 0 0 2px rgba(15, 76, 129, 0.12);
+    }
+
+    .likert-desktop {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .likert-desktop th {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 12px 8px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .likert-desktop th.statement-col {
+      text-align: right;
+      padding-inline-start: 16px;
+      width: 44%;
+    }
+
+    .likert-desktop td {
+      padding: 13px 8px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      background: var(--surface);
+      vertical-align: middle;
+      transition: var(--transition);
+    }
+
+    .likert-desktop tr:last-child td { border-bottom: none; }
+    .likert-desktop tr:hover td { background: #fafcff; }
+    .likert-desktop tr.invalid td { background: var(--danger-soft); }
+
+    .likert-desktop td.statement-cell {
+      text-align: right;
+      padding-inline-start: 16px;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .item-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-inline-end: 8px;
+      flex-shrink: 0;
+    }
+
+    .radio-cell-label {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      width: 100%;
+      min-height: 36px;
+    }
+
+    .radio-cell-label input[type="radio"] {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      margin: 0;
+    }
+
+    .scale-code {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+      font-weight: 600;
+    }
+
+    .likert-mobile-list { display: none; }
+
+    .likert-mobile-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 12px;
+      background: var(--surface-2);
+    }
+
+    .likert-mobile-card.invalid {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .likert-mobile-choices {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .likert-mobile-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .likert-mobile-option:has(input:checked) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+    }
+
+    .likert-mobile-option input {
+      accent-color: var(--primary);
+      width: 18px;
+      height: 18px;
+      margin: 0;
+    }
+
+    textarea.open-input {
+      width: 100%;
+      min-height: 105px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text);
+      background: var(--surface-2);
+      resize: vertical;
+      transition: var(--transition);
+    }
+
+    textarea.open-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+    }
+
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-radius: var(--radius-md);
+      padding: 11px 20px;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(15, 76, 129, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-success {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(13, 148, 136, 0.25);
+    }
+
+    .btn-success:hover {
+      background: #0b7b70;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .btn-danger-outline {
+      background: var(--surface);
+      color: var(--danger);
+      border-color: #f3c2c2;
+    }
+
+    .btn-danger-outline:hover {
+      background: var(--danger-soft);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .alert-banner {
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+      display: none;
+    }
+
+    .alert-banner.error {
+      display: block;
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid #f5b7b7;
+    }
+
+    .alert-banner.success {
+      display: block;
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid #a9e0c2;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-md);
+      display: none;
+    }
+
+    .summary-card.active { display: block; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .kpi-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: center;
+    }
+
+    .kpi-label {
+      font-size: 0.84rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .kpi-val {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .kpi-sub {
+      font-size: 0.8rem;
+      color: var(--accent);
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    #analyticsView { display: none; }
+    #analyticsView.active { display: block; }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 18px;
+      margin: 20px 0;
+    }
+
+    .chart-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .chart-title {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    canvas {
+      width: 100%;
+      height: 250px;
+      display: block;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-top: 14px;
+    }
+
+    table.stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      background: #fff;
+    }
+
+    table.stats-table th, table.stats-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+    }
+
+    table.stats-table th {
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 800;
+    }
+
+    .open-responses-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .open-item-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 0.9rem;
+    }
+
+    .open-item-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .footer-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 760px) {
+      .likert-desktop { display: none; }
+      .likert-mobile-list { display: block; }
+      .hero-card { padding: 20px 16px; }
+      .section-card { padding: 18px 14px; }
+      .charts-grid { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      .topbar, .progress-card, .nav-actions, .no-print { display: none !important; }
+      body { background: #fff; }
+      .section-card, .hero-card, .summary-card, .chart-box {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .section-card.hidden-step { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar no-print">
+      <div class="view-tabs" role="tablist" aria-label="تبديل العرض">
+        <button type="button" class="pill-btn active" id="tabSurvey" onclick="switchMainView('survey')">
+          <span>📝</span> صفحة الاستبيان
+        </button>
+        <button type="button" class="pill-btn" id="tabAnalytics" onclick="switchMainView('analytics')">
+          <span>📊</span> نتائج وإحصائيات الباحث
+          <span class="badge-count" id="respCountBadge">0</span>
+        </button>
+      </div>
+
+      <div class="mode-switch" id="layoutModeSwitch" aria-label="نمط عرض الاستبيان">
+        <button type="button" class="pill-btn active" id="modeWizardBtn" onclick="setLayoutMode('wizard')">محور تلو الآخر</button>
+        <button type="button" class="pill-btn" id="modeAllBtn" onclick="setLayoutMode('all')">صفحة واحدة</button>
+      </div>
+    </div>
+
+    <div id="surveyView">
+      <header class="hero-card">
+        <div class="uni-header">
+          <div>الجمهورية الجزائرية الديمقراطية الشعبية</div>
+          <div>جامعة يحي فارس - المدية</div>
+          <div>كلية العلوم الاقتصادية والعلوم التجارية وعلوم التسيير</div>
+        </div>
+        <div class="survey-tag">استبيان بحثي أكاديمي • السنة الجامعية 2026 / 2027</div>
+        <h1>أثر التضخم وارتفاع تكاليف المعيشة على النمط الاستهلاكي والسلوك الأكاديمي لطلبة الجامعات</h1>
+        <p>
+          عزيزي الطالب عزيزتي الطالبة، السلام عليكم ورحمة الله وبركاته. يقوم الطالب بإعداد بحث يهدف إلى التعرف على مدى تأثير التضخم وارتفاع تكاليف المعيشة على النمط الاستهلاكي والسلوك الأكاديمي لطلبة الجامعات، وتحليل كيفية تكيفهم مع الظروف الاقتصادية الراهنة.
+        </p>
+        <div class="guidelines-box">
+          <strong>تعليمات الإجابة والسرية:</strong>
+          <ul>
+            <li>يرجى تحديد الخيار أو درجة الموافقة التي تعبر بدقة عن واقعك ورأيك؛ لا توجد إجابات صحيحة أو خاطئة، ونحن مهتمون بما تعتقده حقاً.</li>
+            <li>نؤكد أنه سيتم الحفاظ على <strong>السرية التامة</strong> لإجاباتك ولن يتم استخدامها إلا لأغراض البحث العلمي.</li>
+          </ul>
+        </div>
+      </header>
+
+      <div class="progress-card" id="progressCard">
+        <div class="progress-top">
+          <span id="progressText">نسبة الإنجاز: 0% (0 من 20 سؤالاً إلزامياً)</span>
+          <span id="stepIndicator" style="color: var(--primary);">المحور 1 من 5</span>
+        </div>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar-fill" id="progressBar"></div>
+        </div>
+      </div>
+
+      <div id="formAlert" class="alert-banner" role="alert"></div>
+
+      <form id="surveyForm" novalidate>
+        <section class="section-card" data-step="0" id="sec-0">
+          <div class="section-header">
+            <div>
+              <span class="section-num">المحور الأول</span>
+              <h2 class="section-title">البيانات الديموغرافية والشخصية</h2>
+              <p class="section-sub">رجاءً اختر الخيار المناسب لكل سؤال.</p>
+            </div>
+          </div>
+
+          <div class="demo-question" data-q="demo_gender">
+            <div class="q-label">1. الجنس <span class="req-star">*</span></div>
+            <div class="options-grid">
+              <label class="choice-chip"><input type="radio" name="demo_gender" value="ذكر" required /> ذكر</label>
+              <label class="choice-chip"><input type="radio" name="demo_gender" value="أنثى" required /> أنثى</label>
+            </div>
+          </div>
+
+          <div class="demo-question" data-q="demo_level">
+            <div class="q-label">2. المستوى الدراسي <span class="req-star">*</span></div>
+            <div class="options-grid">
+              <label class="choice-chip"><input type="radio" name="demo_level" value="ليسانس" required /> ليسانس</label>
+              <label class="choice-chip"><input type="radio" name="demo_level" value="ماستر" required /> ماستر</label>
+              <label class="choice-chip"><input type="radio" name="demo_level" value="دكتوراه" required /> دكتوراه</label>
+            </div>
+          </div>
+
+          <div class="demo-question" data-q="demo_housing">
+            <div class="q-label">3. مكان الإقامة أثناء الدراسة <span class="req-star">*</span></div>
+            <div class="options-grid">
+              <label class="choice-chip"><input type="radio" name="demo_housing" value="إقامة جامعية (سكن طلابي)" required /> إقامة جامعية (سكن طلابي)</label>
+              <label class="choice-chip"><input type="radio" name="demo_housing" value="مع العائلة" required /> مع العائلة</label>
+              <label class="choice-chip"><input type="radio" name="demo_housing" value="سكن خاص (إيجار)" required /> سكن خاص (إيجار)</label>
+            </div>
+          </div>
+
+          <div class="demo-question" data-q="demo_income">
+            <div class="q-label">4. المصدر الرئيسي للمصروف الشهري <span class="req-star">*</span></div>
+            <div class="options-grid">
+              <label class="choice-chip"><input type="radio" name="demo_income" value="منحة جامعية" required /> منحة جامعية</label>
+              <label class="choice-chip"><input type="radio" name="demo_income" value="دعم من الأهل" required /> دعم من الأهل</label>
+              <label class="choice-chip"><input type="radio" name="demo_income" value="عمل جزئي / خاص" required /> عمل جزئي / خاص</label>
+              <label class="choice-chip"><input type="radio" name="demo_income" value="مصادر أخرى" required /> مصادر أخرى</label>
+            </div>
+          </div>
+
+          <div class="demo-question" data-q="demo_sufficiency">
+            <div class="q-label">5. كيف تقيم مدى كفاية مصاريفك الحالية مقارنة بالعام الماضي؟ <span class="req-star">*</span></div>
+            <div class="options-grid">
+              <label class="choice-chip"><input type="radio" name="demo_sufficiency" value="كافية وتزيد" required /> كافية وتزيد</label>
+              <label class="choice-chip"><input type="radio" name="demo_sufficiency" value="كافية بصعوبة" required /> كافية بصعوبة</label>
+              <label class="choice-chip"><input type="radio" name="demo_sufficiency" value="غير كافية إطلاقاً" required /> غير كافية إطلاقاً</label>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-card hidden-step" data-step="1" id="sec-1">
+          <div class="section-header">
+            <div>
+              <span class="section-num">المحور الثاني</span>
+              <h2 class="section-title">أثر التضخم على النمط الاستهلاكي والإنفاق اليومي</h2>
+              <p class="section-sub">يرجى تحديد درجة موافقتك على العبارات التالية (من 1: غير موافق بشدة إلى 5: موافق بشدة).</p>
+            </div>
+          </div>
+          <div id="likert-container-axis2"></div>
+        </section>
+
+        <section class="section-card hidden-step" data-step="2" id="sec-2">
+          <div class="section-header">
+            <div>
+              <span class="section-num">المحور الثالث</span>
+              <h2 class="section-title">أثر ارتفاع التكاليف على السلوك والأداء الأكاديمي</h2>
+              <p class="section-sub">يرجى تحديد درجة موافقتك على العبارات التالية (من 1: غير موافق بشدة إلى 5: موافق بشدة).</p>
+            </div>
+          </div>
+          <div id="likert-container-axis3"></div>
+        </section>
+
+        <section class="section-card hidden-step" data-step="3" id="sec-3">
+          <div class="section-header">
+            <div>
+              <span class="section-num">المحور الرابع</span>
+              <h2 class="section-title">آليات واستراتيجيات التكيف مع الضغوط الاقتصادية</h2>
+              <p class="section-sub">يرجى تحديد درجة موافقتك على العبارات التالية (من 1: غير موافق بشدة إلى 5: موافق بشدة).</p>
+            </div>
+          </div>
+          <div id="likert-container-axis4"></div>
+        </section>
+
+        <section class="section-card hidden-step" data-step="4" id="sec-4">
+          <div class="section-header">
+            <div>
+              <span class="section-num">المحور الخامس • اختياري</span>
+              <h2 class="section-title">أسئلة مفتوحة ومقترحات</h2>
+              <p class="section-sub">مساحة حرة لمشاركة تجربتك ومقترحاتك لدعم الطلبة.</p>
+            </div>
+          </div>
+
+          <div class="demo-question">
+            <label class="q-label" for="open_obstacle">1. ما هي أكبر عقبة مالية تواجهك حالياً كطالب جامعي؟ (اختياري)</label>
+            <textarea id="open_obstacle" name="open_obstacle" class="open-input" placeholder="اكتب إجابتك هنا..."></textarea>
+          </div>
+
+          <div class="demo-question">
+            <label class="q-label" for="open_suggestions">2. ما هي المقترحات أو الحلول التي تراها مناسبة لمساعدة الطلبة في مواجهة ارتفاع تكاليف المعيشة؟ (اختياري)</label>
+            <textarea id="open_suggestions" name="open_suggestions" class="open-input" placeholder="اكتب مقترحاتك هنا..."></textarea>
+          </div>
+        </section>
+
+        <div class="nav-actions" id="wizardNav">
+          <button type="button" class="btn btn-outline" id="prevBtn" onclick="changeStep(-1)" disabled>→ المحور السابق</button>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary" id="nextBtn" onclick="changeStep(1)">المحور التالي ←</button>
+            <button type="submit" class="btn btn-success" id="submitBtnWizard" style="display:none;">✓ إرسال الاستبيان</button>
+          </div>
+        </div>
+
+        <div class="nav-actions" id="allModeNav" style="display:none; justify-content:flex-end;">
+          <button type="button" class="btn btn-outline" onclick="clearCurrentForm()">مسح الحقول</button>
+          <button type="submit" class="btn btn-success">✓ إرسال الاستبيان</button>
+        </div>
+      </form>
+
+      <div class="summary-card" id="thankYouCard">
+        <div style="text-align:center;">
+          <div style="font-size:2.6rem;">🎓</div>
+          <h2 style="margin:6px 0; color:var(--primary-dark);">شكراً جزيلاً لمشاركتك القيّمة!</h2>
+          <p style="color:var(--muted); max-width:640px; margin:0 auto;">
+            تم تسجيل استجابتك بسرية تامة ضمن بيانات هذا الاستبيان البحثي الخاص بجامعة يحي فارس - المدية. فيما يلي ملخص فوري لمتوسطاتك في المحاور الكمية:
+          </p>
+        </div>
+
+        <div class="kpi-grid" id="userSummaryKpis"></div>
+
+        <div class="nav-actions" style="justify-content:center; margin-top:24px;">
+          <button type="button" class="btn btn-outline" onclick="startNewResponse()">تعبئة استبيان جديد</button>
+          <button type="button" class="btn btn-primary" onclick="switchMainView('analytics')">الانتقال إلى لوحة النتائج والإحصائيات</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="analyticsView">
+      <div class="section-card">
+        <div class="section-header" style="flex-wrap:wrap;">
+          <div>
+            <span class="section-num">لوحة الباحث</span>
+            <h2 class="section-title">التحليل الإحصائي والبيانات المجمّعة</h2>
+            <p class="section-sub">حساب المتوسطات الحسابية والانحراف المعياري وتصدير البيانات (CSV متوافق مع Excel / SPSS أو JSON).</p>
+          </div>
+          <div class="no-print" style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn btn-outline" onclick="seedSampleData(15)">+ إضافة 15 رداً تجريبياً</button>
+            <button type="button" class="btn btn-primary" onclick="exportCSV()">⬇ تصدير CSV</button>
+            <button type="button" class="btn btn-outline" onclick="exportJSON()">⬇ تصدير JSON</button>
+            <button type="button" class="btn btn-outline" onclick="window.print()">🖨 طباعة / PDF</button>
+            <button type="button" class="btn btn-danger-outline" onclick="clearAllResponses()">🗑 مسح الكل</button>
+          </div>
+        </div>
+
+        <div id="analyticsAlert" class="alert-banner"></div>
+
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <div class="kpi-label">إجمالي الاستمارات المجمّعة</div>
+            <div class="kpi-val" id="statTotalN">0</div>
+            <div class="kpi-sub">استمارة مكتملة</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">متوسط النمط الاستهلاكي</div>
+            <div class="kpi-val" id="statAxis2Mean">—</div>
+            <div class="kpi-sub" id="statAxis2Sd">الانحراف المعياري: —</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">متوسط السلوك الأكاديمي</div>
+            <div class="kpi-val" id="statAxis3Mean">—</div>
+            <div class="kpi-sub" id="statAxis3Sd">الانحراف المعياري: —</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">متوسط آليات التكيف</div>
+            <div class="kpi-val" id="statAxis4Mean">—</div>
+            <div class="kpi-sub" id="statAxis4Sd">الانحراف المعياري: —</div>
+          </div>
+        </div>
+
+        <div class="charts-grid">
+          <div class="chart-box">
+            <h3 class="chart-title">متوسط درجات المحاور الثلاثة (من 5)</h3>
+            <canvas id="chartAxes"></canvas>
+          </div>
+          <div class="chart-box">
+            <h3 class="chart-title">تقييم كفاية المصاريف مقارنة بالعام الماضي</h3>
+            <canvas id="chartSufficiency"></canvas>
+          </div>
+          <div class="chart-box">
+            <h3 class="chart-title">توزيع المشاركين حسب المستوى الدراسي</h3>
+            <canvas id="chartLevel"></canvas>
+          </div>
+          <div class="chart-box">
+            <h3 class="chart-title">المصدر الرئيسي للمصروف الشهري</h3>
+            <canvas id="chartIncome"></canvas>
+          </div>
+        </div>
+
+        <h3 class="chart-title" style="margin-top:24px;">جدول إحصاءات العبارات (المتوسط الحسابي والانحراف المعياري من 5)</h3>
+        <div class="table-wrap">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th>المحور</th>
+                <th>العبارة</th>
+                <th>المتوسط (Mean)</th>
+                <th>الانحراف المعياري (SD)</th>
+              </tr>
+            </thead>
+            <tbody id="itemsStatsBody">
+              <tr><td colspan="4" style="text-align:center; color:var(--muted);">لا توجد بيانات بعد. يمكنك تعبئة الاستبيان أو إضافة بيانات تجريبية.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="chart-title" style="margin-top:26px;">إجابات الأسئلة المفتوحة والمقترحات (المحور الخامس)</h3>
+        <div id="openResponsesContainer" class="open-responses-list">
+          <div class="open-item-card" style="color:var(--muted);">لا توجد إجابات نصية مسجلة حالياً.</div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-note">
+      جامعة يحي فارس - المدية • كلية العلوم الاقتصادية والعلوم التجارية وعلوم التسيير • بحث أكاديمي (2026–2027)
+    </footer>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "medea_inflation_survey_responses_v1";
+
+    const LIKERT_SCALE = [
+      { value: 1, label: "غير موافق بشدة" },
+      { value: 2, label: "غير موافق" },
+      { value: 3, label: "محايد" },
+      { value: 4, label: "موافق" },
+      { value: 5, label: "موافق بشدة" }
+    ];
+
+    const AXES = [
+      {
+        id: "axis2",
+        containerId: "likert-container-axis2",
+        shortName: "المحور 2: النمط الاستهلاكي",
+        items: [
+          { code: "A2_1", num: 1, text: "اضطررت لإعادة ترتيب أسبقيات إنفاقي والاستغناء عن بعض الاحتياجات غير الضرورية" },
+          { code: "A2_2", num: 2, text: "أصبحت أعتمد على خيارات ومأكولات أقل تكلفة بسبب ارتفاع أسعار الوجبات" },
+          { code: "A2_3", num: 3, text: "تشكل تكاليف النقل والمواصلات عبئاً كبيراً على ميزانيتي الشهرية" },
+          { code: "A2_4", num: 4, text: "ارتفعت المصاريف الخفيفة أو الطارئة بدرجة جعلت التخطيط المالي أمراً صعباً" },
+          { code: "A2_5", num: 5, text: "انخفضت قدرتي على الادخار الشخصي بشكل ملحوظ مقارنة بالسنوات السابقة" }
+        ]
+      },
+      {
+        id: "axis3",
+        containerId: "likert-container-axis3",
+        shortName: "المحور 3: السلوك الأكاديمي",
+        items: [
+          { code: "A3_1", num: 1, text: "أعتمد كلياً على الملفات الرقمية (PDF) والمراجع الإلكترونية لتفادي مصاريف الطباعة والشراء" },
+          { code: "A3_2", num: 2, text: "يتسبب الضغط المالي والتفكير في المصاريف في تشتيت تركيزي أثناء الدراسة والمذاكرة" },
+          { code: "A3_3", num: 3, text: "أضطر أحياناً للغياب عن بعض الحصص أو المحاضرات لتوفير مصاريف التنقل" },
+          { code: "A3_4", num: 4, text: "أفكر جاداً في التحاق بعمل جزئي لتغطية مصاريفي حتى لو كان ذلك على حساب وقت التحصيل" },
+          { code: "A3_5", num: 5, text: "أواجه صعوبة في الاشتراك في الدورات أو الأنشطة الأكاديمية المدفوعة بسبب تكاليفها" }
+        ]
+      },
+      {
+        id: "axis4",
+        containerId: "likert-container-axis4",
+        shortName: "المحور 4: آليات التكيف",
+        items: [
+          { code: "A4_1", num: 1, text: "أحرص على التشارك مع الزملاء في السكن أو النقل أو شراء المراجع لتخفيض التكلفة" },
+          { code: "A4_2", num: 2, text: "أعتمد على مطاعم وخدمات الجامعة المدعومة بشكل أكبر لتقليل نفقات الإطعام" },
+          { code: "A4_3", num: 3, text: "أصبحت أصمم ميزانية محددة وأتابع إنفاقي بشكل أسبوعي لمنع العجز" },
+          { code: "A4_4", num: 4, text: "أستغل وقت الفراغ للبحث عن مصادر دخل إضافية عبر الإنترنت أو الأعمال الحرة" },
+          { code: "A4_5", num: 5, text: "أطلب الدعم المالي من العائلة بصفة متكررة للوفاء بمتطلبات الدراسة الأساسية" }
+        ]
+      }
+    ];
+
+    const DEMO_FIELDS = ["demo_gender", "demo_level", "demo_housing", "demo_income", "demo_sufficiency"];
+    const ALL_LIKERT_CODES = AXES.flatMap(ax => ax.items.map(it => it.code));
+    const TOTAL_REQUIRED_QUESTIONS = DEMO_FIELDS.length + ALL_LIKERT_CODES.length;
+
+    let currentStep = 0;
+    const TOTAL_STEPS = 5;
+    let layoutMode = "wizard";
+
+    function renderLikertAxes() {
+      AXES.forEach(axis => {
+        const container = document.getElementById(axis.containerId);
+        let html = `
+          <table class="likert-desktop" aria-label="${axis.shortName}">
+            <thead>
+              <tr>
+                <th class="statement-col">العبارة</th>
+                ${LIKERT_SCALE.map(s => `<th>${s.label}<br><span style="font-weight:600; opacity:0.75;">(${s.value})</span></th>`).join("")}
+              </tr>
+            </thead>
+            <tbody>
+        `;
+
+        axis.items.forEach(item => {
+          html += `<tr data-likert-row="${item.code}">
+            <td class="statement-cell"><span class="item-num">${item.num}</span>${item.text}</td>`;
+          LIKERT_SCALE.forEach(s => {
+            html += `<td>
+              <label class="radio-cell-label" title="${s.label}">
+                <input type="radio" name="${item.code}" value="${s.value}" onchange="onAnswerChanged()" />
+                <span class="scale-code">${s.value}</span>
+              </label>
+            </td>`;
+          });
+          html += `</tr>`;
+        });
+
+        html += `</tbody></table><div class="likert-mobile-list">`;
+
+        axis.items.forEach(item => {
+          html += `<div class="likert-mobile-card" data-likert-card="${item.code}">
+            <div class="q-label" style="margin-bottom:6px;"><span class="item-num">${item.num}</span>${item.text} <span class="req-star">*</span></div>
+            <div class="likert-mobile-choices">`;
+          LIKERT_SCALE.forEach(s => {
+            html += `<label class="likert-mobile-option">
+              <span>${s.label}</span>
+              <input type="radio" name="${item.code}" value="${s.value}" onchange="onAnswerChanged()" />
+            </label>`;
+          });
+          html += `</div></div>`;
+        });
+
+        html += `</div>`;
+        container.innerHTML = html;
+      });
+    }
+
+    function getAnsweredCount() {
+      let count = 0;
+      DEMO_FIELDS.forEach(name => {
+        if (document.querySelector(`input[name="${name}"]:checked`)) count++;
+      });
+      ALL_LIKERT_CODES.forEach(code => {
+        if (document.querySelector(`input[name="${code}"]:checked`)) count++;
+      });
+      return count;
+    }
+
+    function updateProgress() {
+      const answered = getAnsweredCount();
+      const pct = Math.round((answered / TOTAL_REQUIRED_QUESTIONS) * 100);
+      document.getElementById("progressBar").style.width = pct + "%";
+      document.getElementById("progressText").textContent =
+        `نسبة الإنجاز: ${pct}% (${answered} من ${TOTAL_REQUIRED_QUESTIONS} سؤالاً إلزامياً)`;
+
+      const stepNames = [
+        "المحور 1 من 5: البيانات الديموغرافية",
+        "المحور 2 من 5: النمط الاستهلاكي",
+        "المحور 3 من 5: السلوك الأكاديمي",
+        "المحور 4 من 5: آليات التكيف",
+        "المحور 5 من 5: أسئلة مفتوحة (اختياري)"
+      ];
+      document.getElementById("stepIndicator").textContent =
+        layoutMode === "wizard" ? stepNames[currentStep] : "عرض جميع المحاور";
+    }
+
+    function onAnswerChanged() {
+      clearAlert();
+      document.querySelectorAll(".invalid").forEach(el => el.classList.remove("invalid"));
+      updateProgress();
+    }
+
+    function setLayoutMode(mode) {
+      layoutMode = mode;
+      document.getElementById("modeWizardBtn").classList.toggle("active", mode === "wizard");
+      document.getElementById("modeAllBtn").classList.toggle("active", mode === "all");
+
+      const sections = document.querySelectorAll(".section-card[data-step]");
+      if (mode === "all") {
+        sections.forEach(sec => sec.classList.remove("hidden-step"));
+        document.getElementById("wizardNav").style.display = "none";
+        document.getElementById("allModeNav").style.display = "flex";
+      } else {
+        document.getElementById("wizardNav").style.display = "flex";
+        document.getElementById("allModeNav").style.display = "none";
+        renderWizardStep();
+      }
+      updateProgress();
+    }
+
+    function renderWizardStep() {
+      if (layoutMode !== "wizard") return;
+      document.querySelectorAll(".section-card[data-step]").forEach(sec => {
+        const stepIdx = Number(sec.getAttribute("data-step"));
+        sec.classList.toggle("hidden-step", stepIdx !== currentStep);
+      });
+      document.getElementById("prevBtn").disabled = currentStep === 0;
+      const isLast = currentStep === TOTAL_STEPS - 1;
+      document.getElementById("nextBtn").style.display = isLast ? "none" : "inline-flex";
+      document.getElementById("submitBtnWizard").style.display = isLast ? "inline-flex" : "none";
+      updateProgress();
+    }
+
+    function validateStep(stepIdx) {
+      let valid = true;
+      let firstInvalidEl = null;
+
+      if (stepIdx === 0) {
+        DEMO_FIELDS.forEach(field => {
+          const checked = document.querySelector(`input[name="${field}"]:checked`);
+          const box = document.querySelector(`.demo-question[data-q="${field}"]`);
+          if (!checked) {
+            valid = false;
+            box.classList.add("invalid");
+            if (!firstInvalidEl) firstInvalidEl = box;
+          }
+        });
+      } else if (stepIdx >= 1 && stepIdx <= 3) {
+        const axis = AXES[stepIdx - 1];
+        axis.items.forEach(item => {
+          const checked = document.querySelector(`input[name="${item.code}"]:checked`);
+          if (!checked) {
+            valid = false;
+            const row = document.querySelector(`tr[data-likert-row="${item.code}"]`);
+            const card = document.querySelector(`.likert-mobile-card[data-likert-card="${item.code}"]`);
+            if (row) row.classList.add("invalid");
+            if (card) card.classList.add("invalid");
+            if (!firstInvalidEl) firstInvalidEl = layoutMode === "wizard" && window.innerWidth <= 760 ? card : (row || card);
+          }
+        });
+      }
+
+      if (!valid && firstInvalidEl) {
+        firstInvalidEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      return valid;
+    }
+
+    function changeStep(delta) {
+      clearAlert();
+      if (delta > 0 && !validateStep(currentStep)) {
+        showAlert("formAlert", "error", "يرجى الإجابة على جميع الأسئلة الإلزامية في هذا المحور قبل الانتقال للمحور التالي.");
+        return;
+      }
+      currentStep = Math.max(0, Math.min(TOTAL_STEPS - 1, currentStep + delta));
+      renderWizardStep();
+      document.getElementById("progressCard").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function showAlert(id, type, msg) {
+      const el = document.getElementById(id);
+      el.className = `alert-banner ${type}`;
+      el.textContent = msg;
+    }
+
+    function clearAlert() {
+      const el = document.getElementById("formAlert");
+      el.className = "alert-banner";
+      el.textContent = "";
+    }
+
+    function mean(arr) {
+      if (!arr.length) return null;
+      return arr.reduce((a, b) => a + b, 0) / arr.length;
+    }
+
+    function sd(arr) {
+      if (arr.length < 2) return 0;
+      const m = mean(arr);
+      const variance = arr.reduce((sum, v) => sum + Math.pow(v - m, 2), 0) / (arr.length - 1);
+      return Math.sqrt(variance);
+    }
+
+    function fmt(num) {
+      return num === null || Number.isNaN(num) ? "—" : num.toFixed(2);
+    }
+
+    document.getElementById("surveyForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      clearAlert();
+
+      for (let s = 0; s <= 3; s++) {
+        if (!validateStep(s)) {
+          if (layoutMode === "wizard") {
+            currentStep = s;
+            renderWizardStep();
+            validateStep(s);
+          }
+          showAlert("formAlert", "error", "توجد بعض الأسئلة الإلزامية غير المجاب عليها. تم تمييزها باللون الأحمر.");
+          return;
+        }
+      }
+
+      const record = {
+        id: "R-" + Date.now().toString(36).toUpperCase(),
+        submittedAt: new Date().toLocaleString("ar-DZ"),
+        demo_gender: document.querySelector('input[name="demo_gender"]:checked').value,
+        demo_level: document.querySelector('input[name="demo_level"]:checked').value,
+        demo_housing: document.querySelector('input[name="demo_housing"]:checked').value,
+        demo_income: document.querySelector('input[name="demo_income"]:checked').value,
+        demo_sufficiency: document.querySelector('input[name="demo_sufficiency"]:checked').value,
+        scores: {},
+        open_obstacle: document.getElementById("open_obstacle").value.trim(),
+        open_suggestions: document.getElementById("open_suggestions").value.trim()
+      };
+
+      ALL_LIKERT_CODES.forEach(code => {
+        record.scores[code] = Number(document.querySelector(`input[name="${code}"]:checked`).value);
+      });
+
+      const a2Mean = mean(AXES[0].items.map(i => record.scores[i.code]));
+      const a3Mean = mean(AXES[1].items.map(i => record.scores[i.code]));
+      const a4Mean = mean(AXES[2].items.map(i => record.scores[i.code]));
+      const totalMean = mean([...AXES[0].items, ...AXES[1].items, ...AXES[2].items].map(i => record.scores[i.code]));
+
+      const all = loadResponses();
+      all.push(record);
+      saveResponses(all);
+      updateBadge();
+
+      document.getElementById("userSummaryKpis").innerHTML = `
+        <div class="kpi-box">
+          <div class="kpi-label">المؤشر العام للتأثر والتكيف</div>
+          <div class="kpi-val">${fmt(totalMean)} / 5</div>
+          <div class="kpi-sub">متوسط 15 عبارة</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">النمط الاستهلاكي</div>
+          <div class="kpi-val">${fmt(a2Mean)} / 5</div>
+          <div class="kpi-sub">المحور الثاني</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">السلوك الأكاديمي</div>
+          <div class="kpi-val">${fmt(a3Mean)} / 5</div>
+          <div class="kpi-sub">المحور الثالث</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">آليات التكيف</div>
+          <div class="kpi-val">${fmt(a4Mean)} / 5</div>
+          <div class="kpi-sub">المحور الرابع</div>
+        </div>
+      `;
+
+      document.getElementById("surveyForm").style.display = "none";
+      document.getElementById("progressCard").style.display = "none";
+      document.getElementById("thankYouCard").classList.add("active");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    function clearCurrentForm() {
+      document.getElementById("surveyForm").reset();
+      clearAlert();
+      document.querySelectorAll(".invalid").forEach(el => el.classList.remove("invalid"));
+      updateProgress();
+    }
+
+    function startNewResponse() {
+      clearCurrentForm();
+      currentStep = 0;
+      document.getElementById("thankYouCard").classList.remove("active");
+      document.getElementById("surveyForm").style.display = "block";
+      document.getElementById("progressCard").style.display = "block";
+      if (layoutMode === "wizard") renderWizardStep();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function loadResponses() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveResponses(list) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    }
+
+    function updateBadge() {
+      document.getElementById("respCountBadge").textContent = loadResponses().length;
+    }
+
+    function switchMainView(view) {
+      const isAnalytics = view === "analytics";
+      document.getElementById("surveyView").style.display = isAnalytics ? "none" : "block";
+      document.getElementById("analyticsView").classList.toggle("active", isAnalytics);
+      document.getElementById("layoutModeSwitch").style.display = isAnalytics ? "none" : "inline-flex";
+
+      document.getElementById("tabSurvey").classList.toggle("active", !isAnalytics);
+      document.getElementById("tabAnalytics").classList.toggle("active", isAnalytics);
+
+      if (isAnalytics) {
+        renderAnalytics();
+      }
+    }
+
+    function renderAnalytics() {
+      const data = loadResponses();
+      const n = data.length;
+      document.getElementById("statTotalN").textContent = n;
+
+      if (n === 0) {
+        ["statAxis2Mean", "statAxis3Mean", "statAxis4Mean"].forEach(id => {
+          document.getElementById(id).textContent = "—";
+        });
+        ["statAxis2Sd", "statAxis3Sd", "statAxis4Sd"].forEach(id => {
+          document.getElementById(id).textContent = "الانحراف المعياري: —";
+        });
+        document.getElementById("itemsStatsBody").innerHTML =
+          `<tr><td colspan="4" style="text-align:center; color:var(--muted);">لا توجد بيانات بعد. يمكنك تعبئة الاستبيان أو الضغط على "+ إضافة 15 رداً تجريبياً".</td></tr>`;
+        document.getElementById("openResponsesContainer").innerHTML =
+          `<div class="open-item-card" style="color:var(--muted);">لا توجد إجابات نصية مسجلة حالياً.</div>`;
+        drawAllCharts([]);
+        return;
+      }
+
+      const axisMeans = AXES.map(ax => {
+        const perRespondentMeans = data.map(r => mean(ax.items.map(it => r.scores[it.code])));
+        return { mean: mean(perRespondentMeans), sd: sd(perRespondentMeans) };
+      });
+
+      document.getElementById("statAxis2Mean").textContent = fmt(axisMeans[0].mean);
+      document.getElementById("statAxis2Sd").textContent = `الانحراف المعياري: ${fmt(axisMeans[0].sd)}`;
+
+      document.getElementById("statAxis3Mean").textContent = fmt(axisMeans[1].mean);
+      document.getElementById("statAxis3Sd").textContent = `الانحراف المعياري: ${fmt(axisMeans[1].sd)}`;
+
+      document.getElementById("statAxis4Mean").textContent = fmt(axisMeans[2].mean);
+      document.getElementById("statAxis4Sd").textContent = `الانحراف المعياري: ${fmt(axisMeans[2].sd)}`;
+
+      let rowsHtml = "";
+      AXES.forEach(ax => {
+        ax.items.forEach(it => {
+          const vals = data.map(r => r.scores[it.code]);
+          rowsHtml += `<tr>
+            <td><strong>${ax.shortName}</strong></td>
+            <td>${it.num}. ${it.text}</td>
+            <td><strong>${fmt(mean(vals))}</strong></td>
+            <td>${fmt(sd(vals))}</td>
+          </tr>`;
+        });
+      });
+      document.getElementById("itemsStatsBody").innerHTML = rowsHtml;
+
+      const openEntries = data.filter(r => r.open_obstacle || r.open_suggestions);
+      if (!openEntries.length) {
+        document.getElementById("openResponsesContainer").innerHTML =
+          `<div class="open-item-card" style="color:var(--muted);">لم يقم أي مشارك بكتابة إجابات في الأسئلة المفتوحة الاختيارية بعد.</div>`;
+      } else {
+        document.getElementById("openResponsesContainer").innerHTML = openEntries.map((r, idx) => `
+          <div class="open-item-card">
+            <div class="open-item-meta">مشارك #${idx + 1} (${r.demo_level} • ${r.demo_housing}) — ${r.submittedAt}</div>
+            ${r.open_obstacle ? `<div><strong>أكبر عقبة مالية:</strong> ${escapeHtml(r.open_obstacle)}</div>` : ""}
+            ${r.open_suggestions ? `<div style="margin-top:4px;"><strong>المقترحات والحلول:</strong> ${escapeHtml(r.open_suggestions)}</div>` : ""}
+          </div>
+        `).join("");
+      }
+
+      drawAllCharts(data, axisMeans);
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    function drawAllCharts(data, axisMeans = []) {
+      const aVals = data.length
+        ? axisMeans.map(x => Number(x.mean.toFixed(2)))
+        : [0, 0, 0];
+      drawBarChart("chartAxes", ["النمط الاستهلاكي", "السلوك الأكاديمي", "آليات التكيف"], aVals, "#0f4c81", 5);
+
+      const suffLabels = ["كافية وتزيد", "كافية بصعوبة", "غير كافية إطلاقاً"];
+      drawBarChart("chartSufficiency", suffLabels, countBy(data, "demo_sufficiency", suffLabels), "#0d9488");
+
+      const lvlLabels = ["ليسانس", "ماستر", "دكتوراه"];
+      drawBarChart("chartLevel", lvlLabels, countBy(data, "demo_level", lvlLabels), "#2563eb");
+
+      const incLabels = ["منحة جامعية", "دعم من الأهل", "عمل جزئي / خاص", "مصادر أخرى"];
+      drawBarChart("chartIncome", incLabels, countBy(data, "demo_income", incLabels), "#7c3aed");
+    }
+
+    function countBy(data, key, labels) {
+      return labels.map(lbl => data.filter(r => r[key] === lbl).length);
+    }
+
+    function drawBarChart(canvasId, labels, values, barColor, fixedMax = null) {
+      const canvas = document.getElementById(canvasId);
+      const dpr = window.devicePixelRatio || 1;
+      const rect = canvas.getBoundingClientRect();
+      const width = rect.width || 360;
+      const height = rect.height || 240;
+
+      canvas.width = width * dpr;
+      canvas.height = height * dpr;
+
+      const ctx = canvas.getContext("2d");
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, width, height);
+
+      const padTop = 28;
+      const padBottom = 46;
+      const padLeft = 18;
+      const padRight = 18;
+      const plotW = width - padLeft - padRight;
+      const plotH = height - padTop - padBottom;
+
+      ctx.strokeStyle = "#e2e8f0";
+      ctx.lineWidth = 1;
+      for (let i = 0; i <= 4; i++) {
+        const y = padTop + (plotH * i) / 4;
+        ctx.beginPath();
+        ctx.moveTo(padLeft, y);
+        ctx.lineTo(width - padRight, y);
+        ctx.stroke();
+      }
+
+      const maxVal = fixedMax !== null ? fixedMax : Math.max(1, ...values);
+      const slotW = plotW / labels.length;
+      const barW = Math.min(46, slotW * 0.52);
+
+      ctx.font = "700 11.5px Cairo, sans-serif";
+      ctx.textAlign = "center";
+
+      labels.forEach((lbl, idx) => {
+        const val = values[idx] || 0;
+        const barH = Math.max(0, (val / maxVal) * plotH);
+        const x = padLeft + idx * slotW + (slotW - barW) / 2;
+        const y = padTop + plotH - barH;
+
+        ctx.fillStyle = barColor;
+        ctx.beginPath();
+        if (ctx.roundRect) {
+          ctx.roundRect(x, y, barW, barH, [6, 6, 0, 0]);
+        } else {
+          ctx.rect(x, y, barW, barH);
+        }
+        ctx.fill();
+
+        ctx.fillStyle = "#132238";
+        ctx.fillText(String(val), x + barW / 2, Math.max(14, y - 6));
+
+        ctx.fillStyle = "#475569";
+        const shortLbl = lbl.length > 16 ? lbl.slice(0, 15) + "…" : lbl;
+        ctx.fillText(shortLbl, x + barW / 2, height - 16);
+      });
+    }
+
+    function seedSampleData(count = 15) {
+      const genders = ["ذكر", "أنثى"];
+      const levels = ["ليسانس", "ماستر", "دكتوراه"];
+      const housings = ["إقامة جامعية (سكن طلابي)", "مع العائلة", "سكن خاص (إيجار)"];
+      const incomes = ["منحة جامعية", "دعم من الأهل", "عمل جزئي / خاص", "مصادر أخرى"];
+      const suffs = ["كافية وتزيد", "كافية بصعوبة", "غير كافية إطلاقاً"];
+      const obstacles = [
+        "ارتفاع أسعار النقل اليومي وكراء السكن مقارنة بقيمة المنحة",
+        "غلاء أسعار المواد الغذائية والمراجع الورقية",
+        "صعوبة التوفيق بين العمل الجزئي ومواعيد المحاضرات",
+        ""
+      ];
+      const suggestions = [
+        "رفع قيمة المنحة الجامعية لتتماشى مع تكاليف المعيشة الحالية",
+        "تحسين خدمات الإطعام والنقل الجامعي وتوفير مراجع رقمية مجانية",
+        "توفير فرص عمل طلابية مرنة داخل الحرم الجامعي",
+        ""
+      ];
+
+      const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+      const randLikert = bias => {
+        const r = Math.random() + bias;
+        if (r < 0.7) return 1;
+        if (r < 1.25) return 2;
+        if (r < 1.85) return 3;
+        if (r < 2.65) return 4;
+        return 5;
+      };
+
+      const existing = loadResponses();
+      for (let i = 0; i < count; i++) {
+        const suff = pick(suffs);
+        const bias = suff === "غير كافية إطلاقاً" ? 1.15 : suff === "كافية بصعوبة" ? 0.65 : -0.2;
+        const scores = {};
+        ALL_LIKERT_CODES.forEach(code => {
+          scores[code] = randLikert(bias);
+        });
+
+        existing.push({
+          id: "SIM-" + (existing.length + 1),
+          submittedAt: new Date().toLocaleString("ar-DZ"),
+          demo_gender: pick(genders),
+          demo_level: pick(levels),
+          demo_housing: pick(housings),
+          demo_income: pick(incomes),
+          demo_sufficiency: suff,
+          scores,
+          open_obstacle: pick(obstacles),
+          open_suggestions: pick(suggestions)
+        });
+      }
+
+      saveResponses(existing);
+      updateBadge();
+      renderAnalytics();
+      showAlert("analyticsAlert", "success", `تمت إضافة ${count} استمارة تجريبية بنجاح.`);
+    }
+
+    function clearAllResponses() {
+      if (!loadResponses().length) return;
+      if (confirm("هل أنت متأكد من حذف جميع الردود المحفوظة في هذا المتصفح؟")) {
+        localStorage.removeItem(STORAGE_KEY);
+        updateBadge();
+        renderAnalytics();
+        showAlert("analyticsAlert", "success", "تم مسح جميع الردود بنجاح.");
+      }
+    }
+
+    function exportCSV() {
+      const data = loadResponses();
+      if (!data.length) {
+        showAlert("analyticsAlert", "error", "لا توجد بيانات لتصديرها.");
+        return;
+      }
+
+      const headers = [
+        "ID", "Submitted_At", "Gender", "Level", "Housing", "Income_Source", "Sufficiency",
+        ...ALL_LIKERT_CODES,
+        "Axis2_Mean", "Axis3_Mean", "Axis4_Mean",
+        "Open_Obstacle", "Open_Suggestions"
+      ];
+
+      const rows = data.map(r => {
+        const a2 = fmt(mean(AXES[0].items.map(i => r.scores[i.code])));
+        const a3 = fmt(mean(AXES[1].items.map(i => r.scores[i.code])));
+        const a4 = fmt(mean(AXES[2].items.map(i => r.scores[i.code])));
+        return [
+          r.id, r.submittedAt, r.demo_gender, r.demo_level, r.demo_housing, r.demo_income, r.demo_sufficiency,
+          ...ALL_LIKERT_CODES.map(c => r.scores[c]),
+          a2, a3, a4,
+          r.open_obstacle || "", r.open_suggestions || ""
+        ];
+      });
+
+      const csvContent = "\uFEFF" + [headers, ...rows]
+        .map(row => row.map(cell => `"${String(cell).replace(/"/g, '""')}"`).join(","))
+        .join("\n");
+
+      downloadFile(csvContent, "medea_university_survey_2026_2027.csv", "text/csv;charset=utf-8;");
+    }
+
+    function exportJSON() {
+      const data = loadResponses();
+      if (!data.length) {
+        showAlert("analyticsAlert", "error", "لا توجد بيانات لتصديرها.");
+        return;
+      }
+      downloadFile(JSON.stringify(data, null, 2), "medea_university_survey_2026_2027.json", "application/json");
+    }
+
+    function downloadFile(content, filename, mimeType) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    renderLikertAxes();
+    renderWizardStep();
+    updateBadge();
+    window.addEventListener("resize", () => {
+      if (document.getElementById("analyticsView").classList.contains("active")) {
+        renderAnalytics();
+      }
+    });
+  </script>
+</body>
+</html>
